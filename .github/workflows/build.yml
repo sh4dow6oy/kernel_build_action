@@ -16,7 +16,7 @@ jobs:
         uses: dabao1955/kernel_build_action@main
         with:
           kernel-url: https://github.com/sh4dow6oy/kernel_samsung_sm8150
-          kernel-dir: msm-4.19
+          kernel-dir: msm-4.14
           kernel-branch: lineage-24.0
           config: r5q_eur_open_defconfig
           arch: arm64
